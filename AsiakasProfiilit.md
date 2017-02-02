@@ -27,7 +27,6 @@ Ryhmä/segmentti:
 Raportin palauttaja
 
 Välineet ja Vehkeet:
-
 Ikää kun on nin on myös materiaa. löytyy joululahjaks saatuja kodin tarpeita.
 Kitaroita ainakin seittemän. 2 kissaa, Jykä ja Reva. Haiseva pesukone.
 Datalaitettakin on, mutta pikkasen jo ikää tullu laitteille. Uutta vois ja pitäis ostaa, mutta ilta-
@@ -62,5 +61,20 @@ niin Petra on hyvä säästämään opiskelun ohella tehtävistä töistä saadu
 Petralla on myös 2viikon loma kesällä, jolloin Petra lähtee kiertään aasiaa yksin, eikä ole silloin
 tavoitettavissa, FYI.
 
+Pasi Ahamies
+Pasi on 23 vuotias tietotekniikan opiskelija. Harva tuntee Pasia henkilökohtaisesti, mutta sitäkin useampi on päässyt tutustumaan häneen internetin keskustelupalstoilla. Pasille keskustelun aiheella ei ole niinkään väliä vaan sillä, että saa eri foorumeihin purkaa omaa pahaa oloaan ja täytettyä sisällään lymyävää ääretöntä tyhjyyttä.  Pasi nimittäin saa räkäisimmät naurunsa siitä kun vastapuoli joutuu vetämään räkää ja kyyneliä takaisin onteloihinsa. Pasi  harrastustoimintaa vain vaikeuttaa koulusta valmistumisen paine. Pasi muistaa kuitenkin äitinsä kertoneen hänelle kuinka juuri hän on planeeta kauneina ja viisain poika, Niinpä pasi pusertaa kraniologejakin kiihottovassa täydellisen symmetrisessä pallopäässään suunnitelman saadakseen paperit koulusta ja tienattua ehkä vähän rahaakin.
 
+ryhmä/segmentti
+muuttuja X
 
+välineet ja vehkeet:
+Kukaan ei tiedä.
+
+Toimeksiantaja Tommi
+Tommi on mies joka kirjottaisi nimensä c:llä jos ois ristitty Mikoksi. Tommi toimii PO:na paikallisessa firmassa. Tommi on tosi aktiivinen kaveri. Tommi juo vaan laatu lagereita. Tommi on aina vastaus kaikkeen. Aina niistä vastauksista ei jää ihan varmin mahdollinen olo asiasta, mutta pakko se on uskoa kun joku kokeneempi sanoo asian niin olevan, kunnes sitten myöhemmässä vaiheessa selviääkin ettei se homma ihan niin ollutkaan. Asian laidan selvitessä Tommi heittää iloset sortsit ja painaa slimfit farkut kahisten kohti asiakastapaamista. Tommi on toimeksiantajana Tommi on vähän kahtiajakaantunut. Kaikki riippu lähinnä siitä miten viimme purjeliito kausi on menny ja onko tyttöystävällä sama näkemys kodin sisustamisesta boheemiksi, mutta käytännön läheiseksi unohtamatta kevyttä marokolaista twistiä joka syntyy kivasti lyhdyillä ja kaakeleilla joita roudataan suoraan marokosta suomeen ja maksua otetaan vaan 25 € per laatta.
+
+Ryhmä/segmentti
+Toimeksiantaja
+
+Välineet ja vehkeet:
+Jäbältä muuten löytyy. Kysy vaan niin saletisti on. Iha mitä vaan. Ja uusinta. Powerin myyjät kiittää.
