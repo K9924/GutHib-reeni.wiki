@@ -47,7 +47,7 @@ epäkelpoonkaan.
 
 
 
-<img src="http://student.labranet.jamk.fi/~K9924/kayttajat/Petra.png" width="120">
+<img src="http://student.labranet.jamk.fi/~K9924/kayttajat/Petra.png">
 
 Opiskelija Petra
 Tässä on nainen joka on tottunut tekeen. Ja siihen, että muutkin tekee. Mitään ei jätetä sattuman varaan
