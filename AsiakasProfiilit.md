@@ -2,7 +2,6 @@ Keksi näitä lisää!
 
 
 
-![alt text][logo]
 
 ![](http://i.imgur.com/njMA4yD.jpg)
 Opiskelija Emppu
@@ -21,7 +20,7 @@ Perus kännykät ja läppärit ja pleikkarit löytyy.
 Onnistuja kun on, ja aikaa jää niin pikkasen parempiin kokkailu välineisiinkin on satsattu hyvät summat.
 
 
-![alt text](http://imgur.com/ZLZ14SH "Logo Title Text 1")
+![](http://i.imgur.com/ZLZ14SH.jpg)
 Opiskelija Joose
 32 Vuotias ikuisuus opiskelija. Hirveästi on opinto, mutta niin on harrastusta ja työtäkin.
 Kerran kouluun päästyään on Joose takertunut kouluelämän vortexeihin kuin täi liisteriin.
@@ -38,7 +37,7 @@ Datalaitettakin on, mutta pikkasen jo ikää tullu laitteille. Uutta vois ja pit
 riennot ja biusa.
 
 
-![alt text](http://imgur.com/de0h2g9 "Logo Title Text 1")
+![](http://i.imgur.com/de0h2g9.jpg)
 Opiskelija Jouni
 Perus Jouni. Mitä tässä nyt sanomaan? Jouni on se perusuurtaja jossain siellä luokassa. 
 Keskiverto. Ainut onnistuminen on 8-luokalla kun oli Ruokajonossa ekana, mutta ei sitten toisaalta
@@ -56,7 +55,7 @@ epäkelpoonkaan.
 
 
 
-![alt text](http://imgur.com/O70IMu3 "Logo Title Text 1")
+![](http://i.imgur.com/O70IMu3.jpg)
 Opiskelija Petra
 Tässä on nainen joka on tottunut tekeen. Ja siihen, että muutkin tekee. Mitään ei jätetä sattuman varaan
 eikä todellakaan tehä mitään enne kuin on soitettu 74 puhelua, pistetty 92547 viestiä whatsappissa ja 
@@ -74,7 +73,7 @@ Petralla on myös 2viikon loma kesällä, jolloin Petra lähtee kiertään aasia
 tavoitettavissa, FYI.
 
 
-![alt text](http://imgur.com/Q90X4bL "Logo Title Text 1")
+![](http://i.imgur.com/O70IMu3.jpg)
 Pasi Ahamies
 Pasi on 23 vuotias tietotekniikan opiskelija. Harva tuntee Pasia henkilökohtaisesti, mutta sitäkin useampi on päässyt tutustumaan häneen internetin keskustelupalstoilla. Pasille keskustelun aiheella ei ole niinkään väliä vaan sillä, että saa eri foorumeihin purkaa omaa pahaa oloaan ja täytettyä sisällään lymyävää ääretöntä tyhjyyttä.  Pasi nimittäin saa räkäisimmät naurunsa siitä kun vastapuoli joutuu vetämään räkää ja kyyneliä takaisin onteloihinsa. Pasi  harrastustoimintaa vain vaikeuttaa koulusta valmistumisen paine. Pasi muistaa kuitenkin äitinsä kertoneen hänelle kuinka juuri hän on planeeta kauneina ja viisain poika, Niinpä pasi pusertaa kraniologejakin kiihottovassa täydellisen symmetrisessä pallopäässään suunnitelman saadakseen paperit koulusta ja tienattua ehkä vähän rahaakin.
 
@@ -85,7 +84,7 @@ välineet ja vehkeet:
 Kukaan ei tiedä.
 
 
-![alt text](http://imgur.com/fxuYebp "Logo Title Text 1")
+![](http://i.imgur.com/fxuYebp.jpg)
 Toimeksiantaja Tommi
 Tommi on mies joka kirjottaisi nimensä c:llä jos ois ristitty Mikoksi. Tommi toimii PO:na paikallisessa firmassa. Tommi on tosi aktiivinen kaveri. Tommi juo vaan laatu lagereita. Tommi on aina vastaus kaikkeen. Aina niistä vastauksista ei jää ihan varmin mahdollinen olo asiasta, mutta pakko se on uskoa kun joku kokeneempi sanoo asian niin olevan, kunnes sitten myöhemmässä vaiheessa selviääkin ettei se homma ihan niin ollutkaan. Asian laidan selvitessä Tommi heittää iloset sortsit ja painaa slimfit farkut kahisten kohti asiakastapaamista. Tommi on toimeksiantajana Tommi on vähän kahtiajakaantunut. Kaikki riippu lähinnä siitä miten viimme purjeliito kausi on menny ja onko tyttöystävällä sama näkemys kodin sisustamisesta boheemiksi, mutta käytännön läheiseksi unohtamatta kevyttä marokolaista twistiä joka syntyy kivasti lyhdyillä ja kaakeleilla joita roudataan suoraan marokosta suomeen ja maksua otetaan vaan 25 € per laatta.
 
@@ -97,4 +96,4 @@ Jäbältä muuten löytyy. Kysy vaan niin saletisti on. Iha mitä vaan. Ja uusin
 
 
 
-http://imgur.com/APBW4Yc : Wizzard
+http://i.imgur.com/APBW4Yc.jpg : Wizzard
