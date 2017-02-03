@@ -45,6 +45,10 @@ Ei tietoa, mutta oletettavasti asiat hyvin. Voisi olettaa ettei löydy mitään 
 kännyköitä ja Eeterissä toimivia täysin automatisoituja AR-laseja, mutta tuski tuhlaa rahaansa mihinkään
 epäkelpoonkaan.
 
+
+
+![alt text](https://s-media-cache-ak0.pinimg.com/originals/aa/d7/c1/aad7c1990f9bda11338aac68c22c34f6.jpg "Petra")
+
 Opiskelija Petra
 Tässä on nainen joka on tottunut tekeen. Ja siihen, että muutkin tekee. Mitään ei jätetä sattuman varaan
 eikä todellakaan tehä mitään enne kuin on soitettu 74 puhelua, pistetty 92547 viestiä whatsappissa ja 
