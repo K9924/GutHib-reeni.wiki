@@ -1,7 +1,10 @@
 Keksi näitä lisää!
 
 
-![alt text](http://imgur.com/njMA4yD "Logo Title Text 1")
+
+![alt text][logo]
+
+[logo]: http://imgur.com/njMA4yD "Logo Title Text 2"
 Opiskelija Emppu
 26 Vuotias Jamkin opiskelija, joka hoitaa hommansa ajallaan ja täsmällisesti
 Opiskelut sujuvat kuin vettä vain ja aina kaikki onnistuu ja jos ei niin hyvien yöunien
