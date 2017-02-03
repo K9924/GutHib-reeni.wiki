@@ -48,7 +48,7 @@ epäkelpoonkaan.
 
 
 
-![image](https://s-media-cache-ak0.pinimg.com/originals/aa/d7/c1/aad7c1990f9bda11338aac68c22c34f6.jpg "Title" {width=40px height=400px})
+![image](http://student.labranet.jamk.fi/~K9924/kayttajat/Petra.png "Title" {width=40px height=400px})
 Opiskelija Petra
 Tässä on nainen joka on tottunut tekeen. Ja siihen, että muutkin tekee. Mitään ei jätetä sattuman varaan
 eikä todellakaan tehä mitään enne kuin on soitettu 74 puhelua, pistetty 92547 viestiä whatsappissa ja 
