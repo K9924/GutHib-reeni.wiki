@@ -55,7 +55,7 @@ epäkelpoonkaan.
 
 
 
-![](http://i.imgur.com/O70IMu3.jpg)
+![](http://i.imgur.com/mv5kdSS.jpg)
 Opiskelija Petra
 Tässä on nainen joka on tottunut tekeen. Ja siihen, että muutkin tekee. Mitään ei jätetä sattuman varaan
 eikä todellakaan tehä mitään enne kuin on soitettu 74 puhelua, pistetty 92547 viestiä whatsappissa ja 
@@ -72,6 +72,12 @@ niin Petra on hyvä säästämään opiskelun ohella tehtävistä töistä saadu
 Petralla on myös 2viikon loma kesällä, jolloin Petra lähtee kiertään aasiaa yksin, eikä ole silloin
 tavoitettavissa, FYI.
 
+
+![](http://i.imgur.com/O70IMu3.jpg)
+Opettaja Oksala
+Oksala on tunnettu iloisesta viserryksestä pitkin kolun käytäviä. Viserrys voi kuulua kaikilta kolun nurkilta yht'aikaa. Sellaisella tarmolla Oksala nimitääin painaa eteenpäin. Oksala on 46 vuoden ikäänsä kerennyt opettaa jo melkein kaikkia mahdollisia ja mahdottomia oppiaineita, mutta tällä hetkellä hän opettaa vain kahta, Tietokantoja ja yrittäjyytä, sillä Oksalan miehen anopin avopuolison lapsuuden kerhotäti oli viinatrokari, joten Oksalalla on siis sisäpiirinnäkemystä asiaan. Oksala on pidetty hahmo opiskelijoiden piireissä juuri iloisen persoonansa ja ymmärtäväisen mielensä takia.
+
+ryhmä/segmenttio
 
 ![](http://i.imgur.com/t6NaEs7.jpg)
 Pasi Ahamies
@@ -96,7 +102,7 @@ Jäbältä muuten löytyy. Kysy vaan niin saletisti on. Iha mitä vaan. Ja uusin
 
 
 ![](http://i.imgur.com/APBW4Yc.jpg)
-Koulutusvastaava: Mustrum Ridcully
+Koulutusvastaava Mustrum
 Mies joka uskoo itkukurkussa(tm) tekemisen ja nopean selittämisen olevan paras tapa saada tasattua oppilaiden päät. Mies joka puhaltaa kaikki ilmat keuhkoistaan nähdessään ensimmäisen vuoden oppilaita. Mies joka seisoo selkäsuorana ruokajonossa. Mies joka on lukenut kaikki painokset Donald E. Knuthin _"The Art of Computer Programming"_:sta. Mies jonka työhuoneessa palaa vuorokauden ympäri kynttilöitä ja haisee salpipietari.
 
 Ryhmä/segmentti
