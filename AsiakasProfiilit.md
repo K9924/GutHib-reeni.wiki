@@ -22,6 +22,7 @@ Onnistuja kun on, ja aikaa jää niin pikkasen parempiin kokkailu välineisiinki
 
 
 ![](http://i.imgur.com/ZLZ14SH.jpg)
+
 Opiskelija Joose
 32 Vuotias ikuisuus opiskelija. Hirveästi on opinto, mutta niin on harrastusta ja työtäkin.
 Kerran kouluun päästyään on Joose takertunut kouluelämän vortexeihin kuin täi liisteriin.
@@ -39,6 +40,7 @@ riennot ja biusa.
 
 
 ![](http://i.imgur.com/de0h2g9.jpg)
+
 Opiskelija Jouni
 Perus Jouni. Mitä tässä nyt sanomaan? Jouni on se perusuurtaja jossain siellä luokassa. 
 Keskiverto. Ainut onnistuminen on 8-luokalla kun oli Ruokajonossa ekana, mutta ei sitten toisaalta
@@ -57,6 +59,7 @@ epäkelpoonkaan.
 
 
 ![](http://i.imgur.com/mv5kdSS.jpg)
+
 Opiskelija Petra
 Tässä on nainen joka on tottunut tekeen. Ja siihen, että muutkin tekee. Mitään ei jätetä sattuman varaan
 eikä todellakaan tehä mitään enne kuin on soitettu 74 puhelua, pistetty 92547 viestiä whatsappissa ja 
@@ -75,12 +78,14 @@ tavoitettavissa, FYI.
 
 
 ![](http://i.imgur.com/O70IMu3.jpg)
-Opettaja Oksala
+
+Opettaja Oksala.
 Oksala on tunnettu iloisesta viserryksestä pitkin kolun käytäviä. Viserrys voi kuulua kaikilta kolun nurkilta yht'aikaa. Sellaisella tarmolla Oksala nimitääin painaa eteenpäin. Oksala on 46 vuoden ikäänsä kerennyt opettaa jo melkein kaikkia mahdollisia ja mahdottomia oppiaineita, mutta tällä hetkellä hän opettaa vain kahta, Tietokantoja ja yrittäjyytä, sillä Oksalan miehen anopin avopuolison lapsuuden kerhotäti oli viinatrokari, joten Oksalalla on siis sisäpiirinnäkemystä asiaan. Oksala on pidetty hahmo opiskelijoiden piireissä juuri iloisen persoonansa ja ymmärtäväisen mielensä takia.
 
 ryhmä/segmenttio
 
 ![](http://i.imgur.com/t6NaEs7.jpg)
+
 Pasi Ahamies
 Pasi on 23 vuotias tietotekniikan opiskelija. Harva tuntee Pasia henkilökohtaisesti, mutta sitäkin useampi on päässyt tutustumaan häneen internetin keskustelupalstoilla. Pasille keskustelun aiheella ei ole niinkään väliä vaan sillä, että saa eri foorumeihin purkaa omaa pahaa oloaan ja täytettyä sisällään lymyävää ääretöntä tyhjyyttä.  Pasi nimittäin saa räkäisimmät naurunsa siitä kun vastapuoli joutuu vetämään räkää ja kyyneliä takaisin onteloihinsa. Pasi  harrastustoimintaa vain vaikeuttaa koulusta valmistumisen paine. Pasi muistaa kuitenkin äitinsä kertoneen hänelle kuinka juuri hän on planeeta kauneina ja viisain poika, Niinpä pasi pusertaa kraniologejakin kiihottovassa täydellisen symmetrisessä pallopäässään suunnitelman saadakseen paperit koulusta ja tienattua ehkä vähän rahaakin.
 
@@ -103,6 +108,7 @@ Jäbältä muuten löytyy. Kysy vaan niin saletisti on. Iha mitä vaan. Ja uusin
 
 
 ![](http://i.imgur.com/APBW4Yc.jpg)
+
 Koulutusvastaava Mustrum
 Mies joka uskoo itkukurkussa(tm) tekemisen ja nopean selittämisen olevan paras tapa saada tasattua oppilaiden päät. Mies joka puhaltaa kaikki ilmat keuhkoistaan nähdessään ensimmäisen vuoden oppilaita. Mies joka seisoo selkäsuorana ruokajonossa. Mies joka on lukenut kaikki painokset Donald E. Knuthin _"The Art of Computer Programming"_:sta. Mies jonka työhuoneessa palaa vuorokauden ympäri kynttilöitä ja haisee salpipietari.
 
