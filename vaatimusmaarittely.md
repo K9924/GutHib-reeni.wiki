@@ -19,15 +19,15 @@
 
 ## Johdatus
 
-Kyberturvallisuuden koulutusvastaava, Karo Saharinen ilmaisi tarpeen sähköiselle järjestelmälle päättötyön tekemisen ja seuraamisen helpottamiseksi.
+JAMkin kyberturvallisuuden koulutusvastaava, Karo Saharinen ilmaisi tarpeen sähköiselle järjestelmälle päättötyön tekemisen ja seuraamisen helpottamiseksi.
 
 
 ### Palvelukuvaus
 
-Aasiakas (Karo Saharinen) haluaisi palvelun, joka automatisoisi päättötyön prosessointia ja näin helpottaisi kaikkien osapuolten elämää. Palvelun tulisi toimia siten, että seuraavat kohdat täyttyisivät.
+Aasiakas (Karo Saharinen) haluaisi palvelun, joka automatisoisi päättötyön prosessointia ja näin helpottaisi kaikkien osapuolten elämää. Palvelun tulisi toimia siten, että alla olevat kohdat voitaisiin toteuttaa sähköisesti, jotta kaikki tarpeellinen löytyisi yhden palvelun kautta ja ylimääräiseltä vaivalta säästyttäisiin.
 
 1. Opiskelija tekee kirjallisen ehdotuksen opinnäytetyön aiheeksi ja toteuttamisaikatauluksi urasuunnitelman pohjalta ja  esittelee sen
-2. Opinnäytetyöstä' vastaava hyväksyy ehdotuksen
+2. Opinnäytetyöstä vastaava hyväksyy ehdotuksen
 3. Koulutuspäällikkö nimeää opinnäytetyön ohjaajan tai ohjaajat tai lausunnonantajan
 4. Opiskelija ja opinnäytetyön ohjaaja(t) laativat tarvittaessa kirjalliset sopimukset toimeksiantajan kanssa
 5. Opiskelija laatii opinnäytetyösuunnitelman ja esittelee sen
@@ -44,7 +44,7 @@ Aasiakas (Karo Saharinen) haluaisi palvelun, joka automatisoisi päättötyön p
 15. Opinnäytetyönohjaaja(t) Arvioi kypsyysnäytteen ja opinnäyettyön, laativat opinnäytetyöstä yhteisen lausunnon ja            antavat arvosanaehdotuksen
 16. Kielikeskus arvioi kypsyysnäytteen
 17. Opinnäytetyöryhmä antaa arvonsanan
-18.Toimittaa opinnäytetyön kirjastoon julkaistavaksi
+18. Toimittaa opinnäytetyön kirjastoon julkaistavaksi
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -56,13 +56,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Koulutusvastaava 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
