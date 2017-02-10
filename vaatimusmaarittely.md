@@ -56,7 +56,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
-Koulutusvastaava 
+asiaskastarina 1
+Koulutusvastaava Mustrum Ridcullyn esoteerinen mieli järkkyy kun hän näkee datavirtojen värähtelyn muutamaa sekunttia ennen kuin sähköpostin ääni varoittaa uuden postin saapuneen. Yli-ikään pääseen saksanhirven tarmolla tämä bittivirtojen tulkitsija ja ikuisendataverkon tuntija näpäyttää viestin auki. Ensilmäyksellä hän ymmärtää mistä on kyse ja valitsee insinööri kokelaalle ohjaajan ja lähettää sähköpostin eteenpäin.
+
+asiakastarina2
+
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
