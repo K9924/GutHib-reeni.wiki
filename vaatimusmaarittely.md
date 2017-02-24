@@ -64,11 +64,10 @@ Pienen iäisyyden jälkeen opinnäytetyö on kuitenkin saatu siihen pisteeseen, 
 
 Viikon sisällä kaikki opinnäytetyön osapuolet ovat käyneet arvioimassa Empun elämän tärkeimmän tekeleen ja antaneet numeron perustuen luetun ymmärtämiseen, tähtikarttojen tarkkaan syynamiseen ja siihen kummalla jalalla on sängystä noustu jos ylipäätään on noustu kun kerran palvelua voi kännykälläkin käyttää.
 
-Empun psyyke joutuu viimeisen kerran koetukselle kun edessä on itsearviointi. Arvioituaan itsensä arvioidusti, arvioi Emppu vielä kerran arvionsa ja arvioi voivansa painaa "tallenna" -nappia joka tallentaa arvion palveluun koodaajan parhaaksi arvioimalla tavalla. 
+Empun psyyke joutuu vielä ainakin kerran koetukselle kun edessä on itsearviointi. Arvioituaan itsensä arvioidusti, arvioi Emppu vielä kerran arvionsa ja arvioi voivansa painaa "tallenna" -nappia joka tallentaa arvion palveluun koodaajan parhaaksi arvioimalla tavalla. Nyt palvelu laskee kaikkien arvioiden keskiarvon ja näyttää yhdellä sivulla kätevästi kaikkien antamat pisteet, keskiarvon ja mahdolliset kommentit jotta saadaan silmäiltyä helposti kaikki prosessissa syntynyt data.
 
 
-
-asiakastarina2: Koulutusvastaava Mustrum Ridcullyn esoteerinen mieli järkkyy kun hän näkee datavirtojen värähtelyn muutamaa sekunttia ennen kuin sähköpostin ääni varoittaa uuden postin saapuneen. Yli-ikään pääseen saksanhirven tarmolla tämä bittivirtojen tulkitsija ja ikuisendataverkon tuntija näpäyttää viestin auki. Ensilmäyksellä hän ymmärtää mistä on kyse ja valitsee insinööri kokelaalle ohjaajan ja lähettää sähköpostin eteenpäin.
+asiakastarina2: Koulutusvastaava Mustrum Ridcullyn esoteerinen mieli järkkyy kun hän näkee datavirtojen värähtelyn muutamaa sekunttia ennen kuin sähköpostin ääni varoittaa uuden postin saapuneen. Yli-ikään pääseen saksanhirven tarmolla tämä bittivirtojen tulkitsija ja ikuisendataverkon tuntija näpäyttää viestin auki. Ensilmäyksellä hän ymmärtää mistä on kyse ja valitsee insinööri kokelaalle ohjaajan ja lähettää sähköpostin eteenpäin. 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
