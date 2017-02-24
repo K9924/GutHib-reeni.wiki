@@ -74,7 +74,7 @@ Opiskelija opinnäytetyön tekijä:
 
 Opiskelija vertaisarvioitsia:
 
-Opettaja ohjaaja:
+[Opettaja ohjaaja](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Ohjaaja-Oksala)
 
 Toimeksiantaja:
 
