@@ -71,11 +71,11 @@ Me, myself and I
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Opinnäytetyö palvelua käyttäisivät:
 
-# Opinnäytetyöntekijä:
+* Opinnäytetyöntekijä:
 [Opiskelija opinnäytetyön tekijä1](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Opiskelija-Emppu)
 [Opiskelija opinnäytetyön tekijä2](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Opiskelija-Joose)
 
-# Vertaisarvioitsija:
+* Vertaisarvioitsija:
 [Opiskelija vertaisarvioitsia1](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Vertaisarvioitsija-Jouni)
 [Opiskelija vertaisarvioitsia2](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Vertaisarvioitsija-Petra)
 
