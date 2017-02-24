@@ -45,7 +45,11 @@ Aasiakas (Karo Saharinen) haluaisi palvelun, joka automatisoisi päättötyön p
 17. Opinnäytetyöryhmä antaa arvonsanan
 18. Toimittaa opinnäytetyön kirjastoon julkaistavaksi
 
-
+Näin ollen palvelussa tulisi olla mahdollista:
+-Tallentaa kaikkien prosessissa olevien tiedot.
+-Mahdollisuus antaa kommentti opinnäytetyön versiosta.
+-Ilmoittaa tehdyistä muutoksista mukana oleville osapuolille.
+-Laskea pisteet.
 
 
 
