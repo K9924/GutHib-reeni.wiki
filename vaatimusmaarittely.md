@@ -56,11 +56,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
-asiaskastarina 1
-Koulutusvastaava Mustrum Ridcullyn esoteerinen mieli järkkyy kun hän näkee datavirtojen värähtelyn muutamaa sekunttia ennen kuin sähköpostin ääni varoittaa uuden postin saapuneen. Yli-ikään pääseen saksanhirven tarmolla tämä bittivirtojen tulkitsija ja ikuisendataverkon tuntija näpäyttää viestin auki. Ensilmäyksellä hän ymmärtää mistä on kyse ja valitsee insinööri kokelaalle ohjaajan ja lähettää sähköpostin eteenpäin.
+asiaskastarina1:  Opiskelija Emppu on työharjoittelun aikana tarmokkaasti nykinyt Tommia hihasta ja ehdotellut vaikka minkälaisia päättötyön aiheita, Tommin niihin kumminkaan sen suuremmin tarttumatta. Nyt EMppu on kuitenkin iskenyt kultasuoneen Tommin mielestä idealla --Plaa Plaa, Keksi ite jotain--. Näin opinnäytetyön aihe saadaan sovittua ja Emppu siirtyy ehdottelemaan koulutusvastaava Mustrumille ja tämä hyväksyykin aiheen suoriltaan tietäen, että kaiken näköinen tutkiminen, sörkkiminen ja asioiden tökkiminen kepillä tien pielessä on se joka pitää pallon pyörimässä ja nostaa ihmiset lopulta tähtien välisiksi vaeltajiksi. koulutusvastaava määrää myös 2 (kaksi) kappaletta ohjaajia työlle. Ohjaajista toisen  
 
-asiakastarina2
 
+
+asiakastarina2: Koulutusvastaava Mustrum Ridcullyn esoteerinen mieli järkkyy kun hän näkee datavirtojen värähtelyn muutamaa sekunttia ennen kuin sähköpostin ääni varoittaa uuden postin saapuneen. Yli-ikään pääseen saksanhirven tarmolla tämä bittivirtojen tulkitsija ja ikuisendataverkon tuntija näpäyttää viestin auki. Ensilmäyksellä hän ymmärtää mistä on kyse ja valitsee insinööri kokelaalle ohjaajan ja lähettää sähköpostin eteenpäin.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
