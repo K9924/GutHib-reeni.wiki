@@ -69,18 +69,27 @@ Me, myself and I
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+Opinnäytetyö palvelua käyttäisivät:
 
-Opiskelija opinnäytetyön tekijä:
+# Opinnäytetyöntekijä:
+[Opiskelija opinnäytetyön tekijä1](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Opiskelija-Emppu)
+[Opiskelija opinnäytetyön tekijä2](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Opiskelija-Joose)
 
-Opiskelija vertaisarvioitsia:
+# Vertaisarvioitsija:
+[Opiskelija vertaisarvioitsia1](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Vertaisarvioitsija-Jouni)
+[Opiskelija vertaisarvioitsia2](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Vertaisarvioitsija-Petra)
 
+# Ohjaaja:
 [Opettaja ohjaaja](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Ohjaaja-Oksala)
 
-Toimeksiantaja:
+# Toimeksiantaja:
+[Toimeksiantaja](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Toimeksiantaja-Tommi)
 
-Koulutusvastaava:
+# Koulutusvastaava:
+[Koulutusvastaava](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Koulutusvastaava-Mustrum)
 
-Villikortti:
+# Ulkopuolinen taho:
+[Villikortti](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Villikortti,-Pasi-Ahamies)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
