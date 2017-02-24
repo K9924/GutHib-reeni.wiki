@@ -17,14 +17,6 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-## Johdatus
-
-JAMkin kyberturvallisuuden koulutusvastaava, Karo Saharinen ilmaisi tarpeen sähköiselle järjestelmälle päättötyön tekemisen ja seuraamisen helpottamiseksi.
-
-
-### Palvelukuvaus
-
-Aasiakas (Karo Saharinen) haluaisi palvelun, joka automatisoisi päättötyön prosessointia ja näin helpottaisi kaikkien osapuolten elämää. Palvelun tulisi toimia siten, että alla olevat kohdat voitaisiin toteuttaa sähköisesti, jotta kaikki tarpeellinen löytyisi yhden palvelun kautta ja ylimääräiseltä vaivalta säästyttäisiin.
 
 1. Opiskelija tekee kirjallisen ehdotuksen opinnäytetyön aiheeksi ja toteuttamisaikatauluksi urasuunnitelman pohjalta ja  esittelee sen
 2. Opinnäytetyöstä vastaava hyväksyy ehdotuksen
