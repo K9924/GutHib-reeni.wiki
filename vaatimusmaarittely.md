@@ -108,18 +108,6 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Palvelussa tulee olla mahdollista kommentointi. | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Palvelun tulee lähettää viestiä kun muutoksia on tehty | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Palvelun tulee olla turvallinen | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Palvelun tulee katkaista yhteys mikäli sitä ei käytetä 10 minuutiin | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Palvelussa tulee olla nähtävissä kaikkien kommentit | Mikä osa-alue | Kuka vastaa | 
-| GENREQ006 | Palvelussa tulee olla kivat värit | ulkoasu | JOku joka ei päässy taidekouluun |
-| GENREQ007 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| GENREQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| GENREQ009 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| GENREQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
 
 
 
@@ -138,44 +126,36 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| GENREQ001 | Palvelussa tulee olla mahdollista kommentointi. | Mikä osa-alue | Kuka vastaa | 
+| GENREQ002 | Palvelun tulee lähettää viestiä kun muutoksia on tehty | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 | Palvelun tulee olla turvallinen | Mikä osa-alue | Kuka vastaa | 
+| GENREQ004 | Palvelun tulee katkaista yhteys mikäli sitä ei käytetä 10 minuutiin | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 | Palvelussa tulee olla nähtävissä kaikkien kommentit | Mikä osa-alue | Kuka vastaa | 
+| GENREQ006 | Palvelussa tulee olla kivat värit | ulkoasu | JOku joka ei päässy taidekouluun |
+| GENREQ007 | Palveluun ei tule ylimääräisten päästä kirjautumaan  | Mikä osa-alue | Kuka vastaa |
+| GENREQ008 | Palvelu ilomittaa käyttäjälle onnistuneista muutoksista | Mikä osa-alue | Kuka vastaa |
+| GENREQ009 | Palvelu ilmoittaa virheistä käyttäjälle | Mikä osa-alue | Kuka vastaa |
+| GENREQ010 | Palvelun tulee olla prosessin sujuvin osa-alue | Mikä osa-alue | Kuka vastaa |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| GENREZ001 | Palvelun tulee toimia yleisimmillä selaimilla. | Mikä osa-alue | Kuka vastaa | 
+| GENREZ002 | Palvelun tulee olla käytettävissä mobiililaiteilla | Mikä osa-alue | Kuka vastaa | 
+| GENREZ003 | Palvelun tulee toimia kaikkien käyttäjien ollessa kirjautuneena | Mikä osa-alue | Kuka vastaa | 
+| GENREZ004 | PAlvelun yhteyden tulee olla salattu | Mikä osa-alue | Kuka vastaa | 
+| GENREZ005 | Palvelun tulee tuoksua kukkasilta | Mikä osa-alue | Kuka vastaa |
 
-### Suorituskyky? (Performance)
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ01x | Sivustolle kirjautuminen saa kesää max. 3 sekunttia | Suorituskyky | Kuka vastaa | 
+| REQ02x | Sivuston tulee huomioida värisokeudesta kärsivät | Käytettävyys | Kuka vastaa | 
+ 
 
 ### Luotettavuus?
 
