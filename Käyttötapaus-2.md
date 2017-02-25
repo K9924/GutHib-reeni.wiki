@@ -1,4 +1,4 @@
-# Käyttötapaus 1: käyttöönotto
+# Käyttötapaus 2: käyttöönotto
 Toimeksiantaja [Joose](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Toimeksiantaja-Tommi) käy rekistöröitymässä palveluun.
 
 ## Laatija
