@@ -54,7 +54,6 @@ Näin ollen palvelussa tulisi olla mahdollista:
 
 
 
-## Asiakastarina
 
 
 ### Vaatimusmäärittelytyön tilaaja
