@@ -4,10 +4,9 @@ Toimeksiantaja Tommi käy rekistöröitymässä palveluun.
 * Me, myself & I
 * 25.2.2017 / 0.1
 * Käyttöönotto
+
 ## Käyttäjäroolit
-rooli | Oikeudet
-------|---------
-Toimeksiantaja | luku- ja kirjoitus
+Toimeksiantaja: luku- ja kirjoitus
 
 ## Esitiedot/ehdot
 * Käyttäjä: toimeksiantaja on saanut automaattisesti lähetetyn viestin palvelusta jossa häntä pyydetään rekistöröitymään palveluun.
