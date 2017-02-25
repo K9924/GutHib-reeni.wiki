@@ -110,11 +110,16 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Palvelussa tulee olla mahdollista kommentointi. | Mikä osa-alue | Kuka vastaa | 
+| GENREQ002 | Palvelun tulee lähettää viestiä kun muutoksia on tehty | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 | Palvelun tulee olla turvallinen | Mikä osa-alue | Kuka vastaa | 
+| GENREQ004 | Palvelun tulee katkaista yhteys mikäli sitä ei käytetä 10 minuutiin | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 | Palvelussa tulee olla nähtävissä kaikkien kommentit | Mikä osa-alue | Kuka vastaa | 
+| GENREQ006 | Palvelussa tulee olla kivat värit | ulkoasu | JOku joka ei päässy taidekouluun |
+| GENREQ007 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| GENREQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| GENREQ009 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| GENREQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
 
 
 
