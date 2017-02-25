@@ -1,6 +1,7 @@
 # Käyttötapaus 1: käyttöönotto
 Toimeksiantaja Tommi käy rekistöröitymässä palveluun.
-# Laatija
+
+## Laatija
 * Me, myself & I
 * 25.2.2017 / 0.1
 * Käyttöönotto
