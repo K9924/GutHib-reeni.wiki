@@ -1,5 +1,5 @@
 # Käyttötapaus 1: käyttöönotto
-Toimeksiantaja Tommi käy rekistöröitymässä palveluun.
+Toimeksiantaja [Tommi](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Toimeksiantaja-Tommi) käy rekistöröitymässä palveluun.
 
 ## Laatija
 * Me, myself & I
