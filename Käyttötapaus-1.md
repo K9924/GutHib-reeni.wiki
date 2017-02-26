@@ -14,10 +14,10 @@ Toimeksiantaja: luku- ja kirjoitus
 * Käyttäjällä tulee olla mahdollisuus varmentaa henkilöllisyytensä mobiilipankin avulla. 
 
 ## Käyttötapauksen kuvaus
-1 Käyttäjä seuraa palvelun hänelle lähettämää linkkiä (P1)
-2 Palvelu pyyttää varmistamaan henkilöllisyyden pankkitunnusten avulla (P2)
-3 Palvelu pyytää tarkastamaan tiedot ja hyväksymään ne. (P3)
-4 Palvelu lisää käyttäjän tietokantaan. (P4)
+1. Käyttäjä seuraa palvelun hänelle lähettämää linkkiä (P1)
+2. Palvelu pyyttää varmistamaan henkilöllisyyden pankkitunnusten avulla (P2)
+3. Palvelu pyytää tarkastamaan tiedot ja hyväksymään ne. (P3)
+4. Palvelu lisää käyttäjän tietokantaan. (P4)
 
 ## Poikkeukset
 * P1 Linkki ei toimi tai on vanhentunut
