@@ -15,7 +15,7 @@ Toimeksiantaja: luku- ja kirjoitus
 
 ## Käyttötapauksen kuvaus
 1. Käyttäjä seuraa palvelun hänelle lähettämää linkkiä (P1)
-2. Palvelu pyyttää varmistamaan henkilöllisyyden pankkitunnusten avulla (P2)
+2. Palvelu pyyttää varmistamaan henkilöllisyyden pankkitunnusten avulla tunnusta luotaessa (P2)
 3. Palvelu pyytää tarkastamaan tiedot ja hyväksymään ne. (P3)
 4. Palvelu lisää käyttäjän tietokantaan. (P4)
 
