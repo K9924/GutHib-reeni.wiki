@@ -113,8 +113,9 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 
 ## Yleiset käyttötapaukset (General Use Cases)
 [Käyttötapaus 1](https://github.com/K9924/GutHib-reeni/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+![](https://www.lucidchart.com/publicSegments/view/c9453156-2d6a-4bd8-b916-c0a58b864a50/image.png)
+
 [Käyttötapaus 2](https://github.com/K9924/GutHib-reeni/wiki/K%C3%A4ytt%C3%B6tapaus-2)
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
