@@ -13,10 +13,10 @@ Opiskelija: Kaikki
 * Käyttäjä: Opiskelija on saanut uuden version valmiiksi opinnäytetyöstään ja lataa sen palveluun muiden luettavaksi ja arvioitavaksi. 
 
 ## Käyttötapauksen kuvaus
-1 Käyttäjä tunnistautuu palveluun (P1)
-2 Käyttäjä lataa uusimman version palveluun
-3 Palvelu lähettää tiedon uudesta versiosta kaikille käyttäjille
-4 Käyttäjä kirjautuu ulos palvelusta
+1. Käyttäjä tunnistautuu palveluun (P1)
+2. Käyttäjä lataa uusimman version palveluun
+3. Palvelu lähettää tiedon uudesta versiosta kaikille käyttäjille
+4. Käyttäjä kirjautuu ulos palvelusta
 
 ## Poikkeukset
 * P1 Palvelussa tapahtuu virhe eikä sisään pystytä kirjautumaan
