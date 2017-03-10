@@ -13,12 +13,12 @@ At the edge of forever corpus callosum made in the interiors of collapsing stars
 
 ##Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-Ominaisuuden tulee toimia sujuvasti mobiililaitteella
-Käyttäjän on pystyttävä todistamaan henkilöllisyytensä
-Käyttäjä on nähtävä heti ensimmäiseksi kirjautumislomake
-Käyttäjän pitää voida luoda tunnukset palveluun
-Käyttäjän pitää pystyä kirjautumaan sisään palveluun
-Jos käyttäjä on unohtanut salasanansa, hänen pitää pystyä palauttamaan se
+* Ominaisuuden tulee toimia sujuvasti mobiililaitteella
+* Käyttäjän on pystyttävä todistamaan henkilöllisyytensä
+* Käyttäjä on nähtävä heti ensimmäiseksi kirjautumislomake
+* Käyttäjän pitää voida luoda tunnukset palveluun
+* Käyttäjän pitää pystyä kirjautumaan sisään palveluun
+* Jos käyttäjä on unohtanut salasanansa, hänen pitää pystyä palauttamaan se
 
 ##Käyttötapaukset (Use Cases)
 
