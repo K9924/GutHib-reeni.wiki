@@ -14,9 +14,9 @@ Opiskelija: Kaikki
 
 ## Käyttötapauksen kuvaus
 1. Käyttäjä tunnistautuu palveluun (P1)
-2. Käyttäjä lataa uusimman version palveluun
-3. Palvelu lähettää tiedon uudesta versiosta kaikille käyttäjille
-4. Käyttäjä kirjautuu ulos palvelusta
+2. Käyttäjä lataa uusimman version palveluun (P2)
+3. Palvelu lähettää tiedon uudesta versiosta kaikille käyttäjille (P3)
+4. Käyttäjä kirjautuu ulos palvelusta (P4)
 
 ## Poikkeukset
 * P1 Palvelussa tapahtuu virhe eikä sisään pystytä kirjautumaan
