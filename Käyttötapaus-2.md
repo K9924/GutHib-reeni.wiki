@@ -1,5 +1,5 @@
 # Käyttötapaus 2: käyttöönotto
-Toimeksiantaja [Joose](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Opiskelija-Joose) käy lisäämässä uusimman version opinnäytetyöstään palveluun.
+Opiskelija [Joose](https://github.com/K9924/GutHib-reeni/wiki/Profiili:-Opiskelija-Joose) käy lisäämässä uusimman version opinnäytetyöstään palveluun.
 
 ## Laatija
 * Me, myself & I
