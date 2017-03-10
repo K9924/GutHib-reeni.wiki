@@ -22,7 +22,7 @@ Opiskelija: Kaikki
 * P1 Palvelussa tapahtuu virhe eikä sisään pystytä kirjautumaan
 * P2 Palvelussa tapahtuu virhe eikä tiedostoa saada ladattua palveluun
 * P3 Sivustolla tapahtuu virhe eikä lähetä sähköposteja
-* P4 Sivustolla tapahtuu virhe eikä henkilö pääse sivustolta ikinä pois vaan jaa limbooooon.
+* P4 Sivustolla tapahtuu virhe eikä henkilö pääse sivustolta ikinä pois vaan jää limbooooon.
  
 ## Lopputulos
 Lopputuloksen käyttäjä on saanut ladattua uusimman version muiden prosessissa mukana olevien luettavaksi ja kommentoitavaksi.
