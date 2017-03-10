@@ -22,5 +22,5 @@ At the edge of forever corpus callosum made in the interiors of collapsing stars
 
 ##Käyttötapaukset (Use Cases)
 
-* [Use Case 1](https://github.com/K9924/GutHib-reeni/wiki/K%C3%A4ytt%C3%B6tapaus-1)
-* [Useless Use Case 2](http://www.theamazingpics.com/wp-content/uploads/2013/02/Stone-Age-Prototype-of-Swiss-Knife.jpg)
+* [Käyttötapaus 1](https://github.com/K9924/GutHib-reeni/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+* [Käyttämätöntapaus 2](http://www.theamazingpics.com/wp-content/uploads/2013/02/Stone-Age-Prototype-of-Swiss-Knife.jpg)
