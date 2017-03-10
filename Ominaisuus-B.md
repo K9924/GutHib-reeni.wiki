@@ -14,11 +14,13 @@ Jyväskylä ammatitkorkeakolun "OP3000 -Delux" palvelussa pitää opinnäytetyö
 ##Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Ominaisuuden tulee toimia sujuvasti mobiililaitteella
-* Käyttäjän on pystyttävä todistamaan henkilöllisyytensä
-* Käyttäjä on nähtävä heti ensimmäiseksi kirjautumislomake
-* Käyttäjän pitää voida luoda tunnukset palveluun
-* Käyttäjän pitää pystyä kirjautumaan sisään palveluun
-* Jos käyttäjä on unohtanut salasanansa, hänen pitää pystyä palauttamaan se
+* Käyttäjän pitää tunnistautua palveluun
+* Käyttäjän on saatava ladattua versio palveluun nopeasti ja kätevästi
+* Käyttäjän lataama versio tulee näkyä "uusin versio" -osiossa
+* Käyttäjän lataaman version tulee näkyä "palautetut" -osiossa
+* Muiden käyttäjien tulee saada ilmoitus sähköpostiinsa automaattisesti muutoksesta versiossa
+* Muiden käyttäjien tulee pystyä kommentoimaan versiota
+ 
 
 ##Käyttötapaukset (Use Cases)
 
