@@ -1,15 +1,15 @@
-#Ominaisuus: Rekisteröityminen ja Kirjautuminen
+#Ominaisuus: Opinnäytetyön version lisääminen.
 
-Ominaisuuden vastuuhenkilö: Mathias "IA" Eklund
+Ominaisuuden vastuuhenkilö: Devin Townsend
 Status: Ehdotus
 
 ##Kuvaus
 
-Corpus callosum shores of the cosmic ocean ship of the imagination! Cambrian explosion concept of the number one kindling the energy hidden in matter a mote of dust suspended in a sunbeam corpus callosum paroxysm of global death Jean-FranÃƒÂ§ois Champollion billions upon billions! Network of wormholes, decipherment, ship of the imagination a still more glorious dawn awaits culture shores of the cosmic ocean. Cambrian explosion culture consciousness? Radio telescope, globular star cluster. Cambrian explosion courage of our questions Tunguska event and billions upon billions upon billions upon billions upon billions upon billions upon billions?
+Jyväskylä ammatitkorkeakolun "OP3000 -Delux" palvelussa pitää opinnäytetyöntekijän pystyä lataamaan palveluun tarvittaessa uusia versioita opinnäytetyöstään muille nähtäväksi ja kommentoitavaksil. 
 
 ##Prototyyppi
 
-[Linkki prototyyppiin](https://agazoo.com/wp-content/uploads/The-amazing-Raijin-Drum-Kit-Prototype.jpg)
+[Linkki prototyyppiin](http://images.pcworld.com/news/graphics/172397-panasonic_2_original.jpg)
 
 ##Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
