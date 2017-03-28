@@ -175,7 +175,17 @@ Linkistä pääset katsomaan MocUp-prototyyppiä palvelusta.
 
 # Testauksen vaatimukset (Testing requirements)
 
-### Testattavuus
+### Testi 1 - kirjautuminen
+
+| Testi| Odotettu tulos |
+|:-:|:-:|
+| Käyttäjä varmentaa itsensä palveluun | Käyttäjä ohjautuu varmentamaan henkilöllisyytensä pankki -palvelun kautta |
+| Käyttäjä kirjoittaa tunnuksen ja salasana ja painaa "Kirjaudu" | Käyttäjä ohjautuu etusivulle |  
+| Käyttäjä vaihtaa kielen | Kieli vaihtuu valittuun kieleen | 
+| Käyttäjä kirjoittaa väärän salasanan tai tunnuksen | sivustolle ilmestyy kehoitus tarkistaa salasana/käyttäjätunnus | 
+| Käyttäjä yrittää tunnistautua sivustolle ennen tunnistautumista | Sivusto kehottaa tunnistautumaan ja luomaan tunnukset | 
+
+### Testi 2
 
 | Testi| Odotettu tulos |
 |:-:|:-:|
@@ -184,6 +194,39 @@ Linkistä pääset katsomaan MocUp-prototyyppiä palvelusta.
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? | 
 | REQ00x | Vaatimus? | 
+
+
+### Testi 3
+
+| Testi| Odotettu tulos |
+|:-:|:-:|
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |  
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+
+
+### Testi 4
+
+| Testi| Odotettu tulos |
+|:-:|:-:|
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |  
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+
+### Testi 5
+
+| Testi| Odotettu tulos |
+|:-:|:-:|
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? |  
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? | 
+
 
 
 
