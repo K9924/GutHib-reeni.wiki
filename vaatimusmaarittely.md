@@ -185,47 +185,38 @@ Linkistä pääset katsomaan MocUp-prototyyppiä palvelusta.
 | Käyttäjä kirjoittaa väärän salasanan tai tunnuksen | sivustolle ilmestyy kehoitus tarkistaa salasana/käyttäjätunnus | 
 | Käyttäjä yrittää tunnistautua sivustolle ennen tunnistautumista | Sivusto kehottaa tunnistautumaan ja luomaan tunnukset | 
 
-### Testi 2
+### Testi 2 - Tiedoston lataaminen palveluun
 
 | Testi| Odotettu tulos |
 |:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |  
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
+| Käyttäjä lataa väärän muotoisen tiedosto tyypin palveluun | Sivusto ilmoittaa virheestä ja kertoo sallitut tiedosto muodot. |
+| Käyttäjä lataa liian ison tiedoston palveluun| Sivusto ilmoittaa virheestä ja kertoo tiedoston suurimman sallitun koon. |  
+| Käyttäjä lataa oikean muotoisen ja kokoisen tiedoston palveluun | Sivusto ilmoittaa onnistuneesta tiedoston tallentamisesta | 
 
 
-### Testi 3
+### Testi 3 - ilmoitus uudesta versiosta
 
 | Testi| Odotettu tulos |
 |:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |  
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
+| Käyttäjä on ladannut onnistuneesti uuden version palveluun | palvelu kysyy kenelle lähetetään viesti uudesta versiosta. |
+| Käyttäjä valitsee "kaikki" | Palvelu lähettää viestin kaikille. |  
+| Käyttäjä valitsee vain tietyt vastaanottajat | Palvelu lähettää viestin vain valituille. | 
 
 
-### Testi 4
+### Testi 4 - kommentointi
 
 | Testi| Odotettu tulos |
 |:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |  
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
+| Käyttäjä kommentoi tekstiä | Palvelu tallettaa kommentit tekstiin oikealle kohdalle ja oikean käyttäjän nimissä |
 
-### Testi 5
+### Testi 5 - itsearviointi
 
 | Testi| Odotettu tulos |
 |:-:|:-:|
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |  
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
-| REQ00x | Vaatimus? | 
+| Käyttäjä painaa "Itsearviointi" -painiketta ennen kuin ohjaaja on asettanut työn arvioitavaksi | Nappi ei ole toiminnassa |
+| Käyttäjä painaa "itsearviointi" -painiketta kun ohjaaja on asettanut työn arvioitavaksi | Käyttäjä ohjautuu itsearviointi -lomakkeeseen |  
+| Käyttäjä painaa "Tallenna" | Arviointi tallentuu järjestelmään | 
+| Käyttäjä painaa "peruuta" | Arviointia ei tallenneta |  
 
 
 
