@@ -197,12 +197,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Palvelu MockUp-prototyyppi
 
+Linkistä pääset katsomaan MocUp-prototyyppiä palvelusta.
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+[Linkki](https://ninjamock.com/s/F5LKL)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
